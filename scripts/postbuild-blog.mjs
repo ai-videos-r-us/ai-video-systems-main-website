@@ -730,6 +730,7 @@ ${INLINE_JS}`;
 
 // Must stay in sync with the #founder sameAs list in index.html.
 const FOUNDER_SAMEAS = [
+  'https://seanmunn.com/',
   'https://www.linkedin.com/in/sean-munn/',
   'https://www.facebook.com/seanharry.johnmunn',
   'https://www.instagram.com/seanmunn.ai/',
