@@ -54,6 +54,8 @@ notfit:
   - "Shopping for cheap batches of AI videos"
 fitnote: "If that's you, the engagement starts with a qualification call, and the first 30 days are covered by a money-back guarantee. If it isn't yet, the [articles on the blog](/blog) will help you more than a call would."
 socials:
+  - label: seanmunn.com
+    href: https://seanmunn.com/
   - label: LinkedIn
     href: https://www.linkedin.com/in/sean-munn/
   - label: YouTube
@@ -71,3 +73,5 @@ socials:
 I'm Sean Munn, founder of AI Video Systems. I've spent more than a decade working across the entire customer-acquisition journey — websites, SEO and paid advertising, lead generation, qualification, sales systems, community growth, AI video, retargeting and automation. Across it, the businesses I've worked with have generated **$60M+ in tracked revenue across 96+ clients**. AI Video Systems is where all of it comes together: a done-for-you lead generation system — content, ads, funnel and email marketing, installed and run so it pays for itself in 30 days, or you don't pay.
 
 This page exists so you know exactly whose advice you're reading on [the blog](/blog), and why it sounds different from most marketing content: it comes from someone who has spent a decade qualifying leads, sitting in sales conversations and being accountable for what closed — not from a content calendar.
+
+For my wider work as a growth partner, beyond AI Video Systems, see my personal site, [seanmunn.com](https://seanmunn.com/).
